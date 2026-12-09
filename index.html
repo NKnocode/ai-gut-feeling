@@ -145,9 +145,6 @@ h3{margin:0;font-size:22px;font-weight:700}
 .rv{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}
 .rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion: reduce){.rv{opacity:1;transform:none;transition:none}}
-.grid3{grid-template-columns:repeat(3,minmax(0,1fr))}
-@media (max-width:1000px){.grid3{grid-template-columns:minmax(0,1fr)}}
-.grid3 .ex{padding:22px}.grid3 .ex h3{font-size:21px}
 .qa{border-top:2px solid var(--ink)}.qa details{border-bottom:1px solid var(--line)}.qa summary{font-size:18px;padding:14px 0}.qa summary::after{font-size:22px}
 .tldr{margin-top:40px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border:2px solid var(--ink)}
 .tldr .tl{padding:20px 22px;border-right:2px solid var(--ink)}
@@ -172,7 +169,14 @@ h3{margin:0;font-size:22px;font-weight:700}
 .prob .more{margin-top:4px}.prob .more p{margin-top:14px}
 #prog{position:fixed;top:0;left:0;height:4px;width:0;background:var(--lime);z-index:30}
 .jump a{padding:6px 10px;font-family:Archivo,'Helvetica Neue',Arial,sans-serif;font-size:13px;font-weight:700;min-height:40px}
-.jump .w{max-width:1320px;gap:6px}
+.jump .w{gap:5px}
+.jump a{padding:6px 8px}
+.kicker{font-size:16px;letter-spacing:0.01em}
+.jump .lbl{display:none !important}
+.jump a{font-size:12.5px;padding:6px 7px}
+.jmenu summary{gap:12px}
+.jmenu summary>span:first-child{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.jmenu summary .open{white-space:nowrap;flex:0 0 auto}
 @media (max-width:1400px){.jump .lbl{display:none}}
 .tabs{flex-wrap:wrap}
 @media (max-width:760px){
@@ -199,34 +203,32 @@ h3{margin:0;font-size:22px;font-weight:700}
 <nav class="jump" aria-label="Page sections">
   <div class="w" id="jumpw">
     <span class="lbl">Jump to</span>
-    <a href="#s-why">Why I do this</a>
     <a href="#s-idea">The idea</a>
     <a href="#s-sides">Both sides</a>
     <a href="#s-research">The research</a>
-    <a href="#s-belief">What I believe</a>
     <a href="#s-today">What to do today</a>
     <a href="#s-how">How it works</a>
     <a href="#s-examples">Examples</a>
     <a href="#s-questions">Questions</a>
+    <a href="#s-belief">What I believe</a>
     <a href="evidence.html">The evidence &rsaquo;</a>
     <a href="#s-help" class="help">Share a case</a>
   </div>
   <span class="more-r" aria-hidden="true">&rsaquo;</span>
   <details class="jmenu" id="jmenu">
-    <summary><span>Page sections <span id="jcur" style="color:var(--muted)"></span></span><span class="open">11 sections &#9662;</span></summary>
+    <summary><span>Page sections <span id="jcur" style="color:var(--muted)"></span></span><span class="open">10 sections &#9662;</span></summary>
     <div class="list">
-      <a href="#s-why"><span class="num">01</span>Why I am doing this</a>
-      <a href="#s-idea"><span class="num">02</span>The idea</a>
-      <a href="#s-sides"><span class="num">03</span>Both sides</a>
-      <a href="#s-research"><span class="num">04</span>The research</a>
-      <a href="#s-belief"><span class="num">05</span>What I believe</a>
-      <a href="#s-today"><span class="num">06</span>What to do today</a>
-      <a href="#s-how"><span class="num">07</span>How it works</a>
-      <a href="#s-hood"><span class="num">08</span>Under the hood</a>
-      <a href="#s-examples"><span class="num">09</span>Examples</a>
-      <a href="#s-questions"><span class="num">10</span>Questions</a>
+      <a href="#s-idea"><span class="num">01</span>The idea</a>
+      <a href="#s-sides"><span class="num">02</span>Both sides</a>
+      <a href="#s-research"><span class="num">03</span>The research</a>
+      <a href="#s-today"><span class="num">04</span>What to do today</a>
+      <a href="#s-how"><span class="num">05</span>How it works</a>
+      <a href="#s-hood"><span class="num">06</span>Under the hood</a>
+      <a href="#s-examples"><span class="num">07</span>Examples</a>
+      <a href="#s-questions"><span class="num">08</span>Questions</a>
+      <a href="#s-belief"><span class="num">09</span>What I believe</a>
       <a href="evidence.html"><span class="num">&rsaquo;</span>The evidence (separate page)</a>
-      <a href="#s-help" class="help"><span class="num">11</span>Share a case</a>
+      <a href="#s-help" class="help"><span class="num">10</span>Share a case</a>
     </div>
   </details>
 </nav>
@@ -246,21 +248,11 @@ h3{margin:0;font-size:22px;font-weight:700}
   <div aria-hidden="true" style="margin-top:48px;height:56px;background:repeating-conic-gradient(var(--ink) 0 25%,var(--paper) 0 50%) 0 0 / 56px 56px round;border:2px solid var(--ink)"></div>
 </div>
 
-<!-- 00 WHY -->
-<div class="w sec" id="s-why" style="padding-top:24px">
-  <div class="kicker">01 / Why I am doing this</div>
-  <h2>I am not neutral. Here is my stake.</h2>
-  <p class="intro">I use AI every day, and I am overwhelmed by how fast it is moving. My closest friends and I talk about it often. We are worried about our own futures, and about the future of people and of every sentient being.</p>
-  <p class="intro">I am trying to find some kind of truth in all of this, and to help in whatever small way I can, so that a far greater intelligence arrives safely. Along the way I hope to understand a little more about what intelligence and consciousness are, outside a human body.</p>
-  <p class="intro">I do not know better than the people who do this research. I am gathering what they found and adding my own experience as a user. And if this idea turns out to work, I would want to build it and earn from it, as the AI companies do.</p>
-  <p class="intro" style="font-weight:700;color:var(--ink)">All of that is my bias. Please read the rest with it in mind.</p>
-</div>
-
 <!-- 01 THE IDEA -->
 <div class="band" id="s-idea">
   <div class="w split">
     <div class="l">
-      <div class="kicker" style="color:var(--lime)">02 / The idea</div>
+      <div class="kicker" style="color:var(--lime)">01 / The idea</div>
       <h2 style="color:var(--bandfg)">Spot the bad move before the game is lost.</h2>
     </div>
     <div class="r">
@@ -273,7 +265,7 @@ h3{margin:0;font-size:22px;font-weight:700}
 
 <!-- 02 BOTH SIDES -->
 <div class="w sec" id="s-sides">
-  <div class="kicker">03 / Both sides</div>
+  <div class="kicker">02 / Both sides</div>
   <h2>It would check the AI. It would also check us.</h2>
   <p class="intro">Most tools I found that check AI look mainly at the AI. But the answer is shaped by the question, and the person asking is also a source of error. Half of this project is about that.</p>
   <div class="band" style="margin:28px 0 0;padding:24px 28px;font-size:20px;line-height:1.4;font-weight:700">Our habits can go into the AI, and come back out. Checking only the AI may miss half the problem.</div>
@@ -311,11 +303,11 @@ h3{margin:0;font-size:22px;font-weight:700}
 
 <!-- 03 THE RESEARCH -->
 <div class="w sec" id="s-research">
-  <div class="kicker">04 / The research</div>
+  <div class="kicker">03 / The research</div>
   <h2>What studies say, and what they do not.</h2>
   <p class="intro">I am not a scientist. I read this research with an AI assistant, reviewed its work myself, and had two other AI models check it. Mistakes were found and corrected, and many papers were read only in part. The full record is on the <a href="evidence.html">evidence page</a>.</p>
   <p class="intro" style="font-size:22px;font-weight:700;color:var(--ink);margin-top:32px">A gut feeling is only as good as the feedback that trained it.</p>
-  <p class="intro">That holds for people and, as a comparison, for AI models. A model&#39;s sense of what a good answer is also comes from feedback. The three problems below are what the wrong feedback produces.</p>
+  <p class="intro">That holds for people and, as a comparison, for AI models. A model&#39;s sense of what a good answer also comes from feedback. The three problems below are what the wrong feedback produces.</p>
   <div class="fb" role="img" aria-label="Approval as feedback produces flattery. Exam scoring produces confident guessing. Rewarding a task that only counts as solved produces shortcuts.">
     <div class="fbh">The feedback a model gets</div><div></div><div class="fbh">What it produces</div>
     <div class="fbin">Approval: which answer people rate higher</div><div class="fbar" aria-hidden="true">&rarr;</div><div class="fbout">Flattery</div>
@@ -395,28 +387,9 @@ h3{margin:0;font-size:22px;font-weight:700}
   </div>
 </div>
 
-<!-- 07 THE LONGER VIEW -->
-<div class="band" style="margin-top:96px" id="s-belief">
-  <div class="w split">
-    <div class="l">
-      <div class="kicker" style="color:var(--lime)">05 / What I believe</div>
-      <h2 style="color:var(--bandfg)">Belief, kept apart from evidence.</h2>
-    </div>
-    <div class="r">
-      <p>I believe we are living through what may be the most important period in human history. A far greater intelligence is being built, and it is arriving faster than our ability to check it.</p>
-      <p>I do not think the danger is that it becomes too intelligent. It learns from us and it is rewarded by us, so what comes out reflects what we put in. We cannot only blame the wind for messing our room if we opened the window. <span style="color:var(--lime)">The truth, I believe, lies somewhere in between what people get wrong and what machines get wrong</span>, and neither side sees it clearly alone.</p>
-      <p>So I would not limit how intelligent AI becomes. I would change what we reward, in the models and in ourselves: an honest &quot;I don&#39;t know&quot; should be worth more than a confident guess, and a correction worth more than agreement.</p>
-      <p>I also believe nobody should be trusted to get this right alone. Everyone who builds AI or warns about it has something at stake, and so do I. That is why I think rules and tests from outside are needed, and why regulation seems crucial to me. I do not understand why it has not been done by now.</p>
-      <p>And I am hopeful. We have a chance to bring this intelligence into the world safely and to flourish with it, not only humans but every sentient being. Ilya Sutskever, whose explanation of the value function first inspired this project, has suggested that <span style="color:var(--lime)">AI should be built to care about sentient life</span>. Of the people leading this work he is the one I find most convincing, and that is a personal judgment. Perhaps along the way we will also understand more about what consciousness is.</p>
-      <p>I am an idealist about the goal, and a sceptic about the way there.</p>
-      <p>This section is a belief, not a finding.</p>
-    </div>
-  </div>
-</div>
-
 <!-- 04 TODAY -->
 <div class="w sec" id="s-today">
-  <div class="kicker">06 / What you can do today</div>
+  <div class="kicker">04 / What you can do today</div>
   <h2>Six habits that need no tool.</h2>
   <p class="intro">Each of these changed what an AI answered in a study. None has been shown to improve a person's finished work. That test has not been done.</p>
   <p style="margin:20px 0 0"><button type="button" class="more-btn" id="copyhabits" style="margin-top:0">Copy the six habits as text</button> <span id="copied" class="note" role="status" style="margin-left:10px"></span></p>
@@ -434,7 +407,7 @@ h3{margin:0;font-size:22px;font-weight:700}
 
 <!-- 03 HOW IT WORKS -->
 <div class="w sec" id="s-how">
-  <div class="kicker">07 / How it works</div>
+  <div class="kicker">05 / How it works</div>
   <h2>Four moments, one verdict, no new chatbot.</h2>
   <p class="intro">This is the plan. None of it is built or tested yet.</p>
   <div class="row">
@@ -459,7 +432,7 @@ h3{margin:0;font-size:22px;font-weight:700}
 
 <!-- 04 UNDER THE HOOD -->
 <div class="w sec" id="s-hood">
-  <div class="kicker">08 / Under the hood</div>
+  <div class="kicker">06 / Under the hood</div>
   <h2>How the checking would be done.</h2>
   <p class="intro">For people who build with AI and want to know what is planned inside.</p>
   <details class="more">
@@ -488,7 +461,7 @@ h3{margin:0;font-size:22px;font-weight:700}
 
 <!-- 05 EXAMPLES -->
 <div class="w sec" id="s-examples">
-  <div class="kicker">09 / Examples</div>
+  <div class="kicker">07 / Examples</div>
   <h2>Nine cases, three for each problem.</h2>
   <p class="intro">For each problem there is one everyday case, one case from the record, and one from training or testing. The everyday cases are imagined. The others are real and name their source. The second box in each says how it should be: closer to the facts and less bent by what anyone hopes to hear. It is an aim, not a result.</p>
   <div class="tabs" role="tablist" aria-label="Examples by problem" style="margin-top:28px"><button type="button" class="tabbtn extab" role="tab" id="ext-0" aria-controls="exp-0" aria-selected="true">Flattery (3)</button><button type="button" class="tabbtn extab" role="tab" id="ext-1" aria-controls="exp-1" aria-selected="false">Invention (3)</button><button type="button" class="tabbtn extab" role="tab" id="ext-2" aria-controls="exp-2" aria-selected="false">Crossing the line (3)</button></div>
@@ -580,7 +553,7 @@ h3{margin:0;font-size:22px;font-weight:700}
 
 <!-- 06 FAIR QUESTIONS -->
 <div class="w sec" id="s-questions">
-  <div class="kicker">10 / Fair questions</div>
+  <div class="kicker">08 / Fair questions</div>
   <h2>Straight answers.</h2>
   <div class="qa">
     <details><summary>Where can I use it?</summary>
@@ -600,10 +573,29 @@ h3{margin:0;font-size:22px;font-weight:700}
   </div>
 </div>
 
+<!-- 07 THE LONGER VIEW -->
+<div class="band" style="margin-top:96px" id="s-belief">
+  <div class="w split">
+    <div class="l">
+      <div class="kicker" style="color:var(--lime)">09 / What I believe</div>
+      <h2 style="color:var(--bandfg)">Belief, kept apart from evidence.</h2>
+    </div>
+    <div class="r">
+      <p>I believe we are living through what may be the most important period in human history. A far greater intelligence is being built, and it is arriving faster than our ability to check it.</p>
+      <p>I do not think the danger is that it becomes too intelligent. It learns from us and it is rewarded by us, so what comes out reflects what we put in. We cannot only blame the wind for messing our room if we opened the window. <span style="color:var(--lime)">The truth, I believe, lies somewhere in between what people get wrong and what machines get wrong</span>, and neither side sees it clearly alone.</p>
+      <p>So I would not limit how intelligent AI becomes. I would change what we reward, in the models and in ourselves: an honest &quot;I don&#39;t know&quot; should be worth more than a confident guess, and a correction worth more than agreement.</p>
+      <p>I also believe nobody should be trusted to get this right alone. Everyone who builds AI or warns about it has something at stake, and so do I. That is why I think rules and tests from outside are needed, and why regulation seems crucial to me. I do not understand why it has not been done by now.</p>
+      <p>And I am hopeful. We have a chance to bring this intelligence into the world safely and to flourish with it, not only humans but every sentient being. Ilya Sutskever, whose explanation of the value function first inspired this project, has suggested that <span style="color:var(--lime)">AI should be built to care about sentient life</span>. Of the people leading this work he is the one I find most convincing, and that is a personal judgment. Perhaps along the way we will also understand more about what consciousness is.</p>
+      <p>I am an idealist about the goal, and a sceptic about the way there.</p>
+      <p>This section is a belief, not a finding.</p>
+    </div>
+  </div>
+</div>
+
 <!-- 08 WHERE IT STANDS -->
 <div class="w" style="padding-top:96px;padding-bottom:96px" id="s-help">
   <div class="cta">
-    <div class="kicker">11 / Where it stands</div>
+    <div class="kicker">10 / Where it stands</div>
     <h2 style="margin:0;font-size:clamp(28px,3.6vw,42px);line-height:1.1">Concept stage. Next: a fair test.</h2>
     <p>Nothing here is built yet, and nothing is for sale today. The first prototype will be used on real work and measured against normal AI, one added line of instruction, a strong skill and an ordinary checking agent on the same tasks: real mistakes caught, false alarms, and time added. It earns its place only if it prevents mistakes they miss. Whichever way the test goes, I will publish the result.</p>
     <p><b>You can help now.</b> Tell me the last AI mistake you caught, and whether AI ever agreed with you when you were wrong. A few short questions, no sign-in. Real cases are what the test will be built from.</p>
