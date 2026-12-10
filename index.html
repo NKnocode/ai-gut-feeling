@@ -195,12 +195,54 @@ h1{max-width:none;font-size:clamp(40px,7vw,92px);white-space:nowrap}
 }
 .hl,.step,.cta,.cta p,.cta h2,.cta .kicker,.tag.first,.jump a.help,.jmenu .list a.help,.letter,.onlime,.onlime p,.onlime h3,.onlime a,.onlime b{color:#0A0A0A}
 .cta .btn{background:#0A0A0A;color:#FFFFFF}
+.side{display:none}
+.soft{background:var(--soft);margin-top:96px;padding-bottom:96px}
+.soft > .sec{padding-top:88px}
+.band + .soft{margin-top:0}
+.soft + .band{margin-top:0 !important}
+/* 1 text column: easier line length, visuals stay wide */
+.intro,.sec > p,.sec > .note,.lead,.qa details p,.sec > h2,.split p{max-width:760px !important}
+@media (min-width:1300px){
+  body{padding-left:260px}
+  .jump,.toprow{display:none !important}
+  .side{display:flex;flex-direction:column;position:fixed;top:0;left:0;bottom:0;width:260px;box-sizing:border-box;padding:28px 18px 28px;border-right:2px solid var(--ink);background:var(--paper);overflow-y:auto;z-index:20}
+  .sidettl{font-size:20px;font-weight:800;letter-spacing:-0.02em;line-height:1.15;text-decoration:none;color:var(--ink)}
+  .sidestage{align-self:flex-start;margin-top:12px;font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:12px;font-weight:600;border:2px solid var(--ink);padding:4px 10px}
+  .side nav{display:flex;flex-direction:column;gap:2px;margin-top:24px}
+  .side nav a{display:flex;gap:10px;align-items:baseline;padding:8px 10px;text-decoration:none;font-size:15px;font-weight:600;line-height:1.3;color:var(--ink);border-left:4px solid transparent}
+  .side nav a .num{flex:0 0 20px;font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:12px;color:var(--muted)}
+  .side nav a:hover{background:var(--soft)}
+  .side nav a.on{border-left-color:var(--lime);background:var(--soft);font-weight:800}
+  .side nav a.help{margin-top:14px;background:var(--lime);color:#0A0A0A;border:2px solid var(--ink);font-weight:800}
+  .side nav a.help .num{color:#0A0A0A}
+  .side nav a[href="evidence.html"]{margin-top:8px;border-top:2px solid var(--line);padding-top:12px}
+  [id^="s-"]{scroll-margin-top:24px}
+  .w[style*="padding-top:96px;padding-bottom:72px"]{padding-top:72px !important}
+}
 </style>
 </head>
-<body>
+<body id="top">
 <div id="prog" aria-hidden="true"></div>
+<aside class="side" aria-label="Page sections">
+<a class="sidettl" href="#top">AI with a gut feeling</a>
+<div class="sidestage">Concept stage</div>
+<nav>
+<a href="#s-idea"><span class="num">01</span>The idea</a>
+      <a href="#s-sides"><span class="num">02</span>Both sides</a>
+      <a href="#s-research"><span class="num">03</span>The research</a>
+      <a href="#s-today"><span class="num">04</span>What to do today</a>
+      <a href="#s-how"><span class="num">05</span>How it works</a>
+      <a href="#s-hood"><span class="num">06</span>Under the hood</a>
+      <a href="#s-examples"><span class="num">07</span>Examples</a>
+      <a href="#s-questions"><span class="num">08</span>Questions</a>
+      <a href="#s-belief"><span class="num">09</span>What I believe</a>
+      <a href="evidence.html"><span class="num">&rsaquo;</span>The evidence</a>
+      <a href="#s-help" class="help"><span class="num">10</span>Share a case</a>
+</nav>
+</aside>
 
-<div class="w" style="padding-top:24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
+
+<div class="w toprow" style="padding-top:24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
   <div style="font-weight:800;font-size:17px">AI with a gut feeling</div>
   <div class="mono" style="font-size:13px;font-weight:600;border:2px solid var(--ink);padding:6px 12px">Concept stage</div>
 </div>
@@ -269,6 +311,7 @@ h1{max-width:none;font-size:clamp(40px,7vw,92px);white-space:nowrap}
 </div>
 
 <!-- 02 BOTH SIDES -->
+<div class="soft">
 <div class="w sec" id="s-sides">
   <div class="kicker">02 / Both sides</div>
   <h2>It would check the AI. It would also check us.</h2>
@@ -306,6 +349,7 @@ h1{max-width:none;font-size:clamp(40px,7vw,92px);white-space:nowrap}
   </div>
 </div>
 
+</div>
 <!-- 03 THE RESEARCH -->
 <div class="w sec" id="s-research">
   <div class="kicker">03 / The research</div>
@@ -393,6 +437,7 @@ h1{max-width:none;font-size:clamp(40px,7vw,92px);white-space:nowrap}
 </div>
 
 <!-- 04 TODAY -->
+<div class="soft">
 <div class="w sec" id="s-today">
   <div class="kicker">04 / What you can do today</div>
   <h2>Six habits that need no tool.</h2>
@@ -410,6 +455,7 @@ h1{max-width:none;font-size:clamp(40px,7vw,92px);white-space:nowrap}
   </div>
 </div>
 
+</div>
 <!-- 03 HOW IT WORKS -->
 <div class="w sec" id="s-how">
   <div class="kicker">05 / How it works</div>
@@ -436,6 +482,7 @@ h1{max-width:none;font-size:clamp(40px,7vw,92px);white-space:nowrap}
 </div>
 
 <!-- 04 UNDER THE HOOD -->
+<div class="soft">
 <div class="w sec" id="s-hood">
   <div class="kicker">06 / Under the hood</div>
   <h2>How the checking would be done.</h2>
@@ -464,6 +511,7 @@ h1{max-width:none;font-size:clamp(40px,7vw,92px);white-space:nowrap}
   <p class="note">What it cannot do: read a model's private reasoning, watch tools that do not allow a plugin to step in, or guarantee that an answer is true.</p>
 </div>
 
+</div>
 <!-- 05 EXAMPLES -->
 <div class="w sec" id="s-examples">
   <div class="kicker">07 / Examples</div>
@@ -557,6 +605,7 @@ h1{max-width:none;font-size:clamp(40px,7vw,92px);white-space:nowrap}
 </div>
 
 <!-- 06 FAIR QUESTIONS -->
+<div class="soft">
 <div class="w sec" id="s-questions">
   <div class="kicker">08 / Fair questions</div>
   <h2>Straight answers.</h2>
@@ -578,6 +627,7 @@ h1{max-width:none;font-size:clamp(40px,7vw,92px);white-space:nowrap}
   </div>
 </div>
 
+</div>
 <!-- 07 THE LONGER VIEW -->
 <div class="band" style="margin-top:96px" id="s-belief">
   <div class="w split">
@@ -694,6 +744,19 @@ h1{max-width:none;font-size:clamp(40px,7vw,92px);white-space:nowrap}
     function fb(){var ta=document.createElement('textarea');ta.value=t;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');ok();}catch(e){o.textContent='Could not copy. Select the text by hand.';}document.body.removeChild(ta);}
     if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,fb);}else{fb();}
   });}
+})();
+</script>
+<script>
+(function(){
+  var links=[].slice.call(document.querySelectorAll('.side nav a[href^="#s-"]'));
+  var tg=links.map(function(a){return document.getElementById(a.getAttribute('href').slice(1));});
+  var busy=false;
+  function upd(){busy=false;var line=window.innerHeight*0.25,cur=-1;
+    tg.forEach(function(el,k){if(el&&el.getBoundingClientRect().top<=line){cur=k;}});
+    links.forEach(function(a,k){a.classList.toggle('on',k===cur);});}
+  window.addEventListener('scroll',function(){if(!busy){busy=true;requestAnimationFrame(upd);}},{passive:true});
+  window.addEventListener('hashchange',function(){setTimeout(upd,120);});
+  upd();
 })();
 </script>
 </body>
