@@ -364,7 +364,7 @@ h1{max-width:none;font-size:clamp(40px,7vw,92px);white-space:nowrap}
     <div class="fbin">Exam scoring: &quot;I don&#39;t know&quot; counts as wrong</div><div class="fbar" aria-hidden="true">&rarr;</div><div class="fbout">Confident guessing</div>
     <div class="fbin">&quot;The task counts as solved&quot;, by any route</div><div class="fbar" aria-hidden="true">&rarr;</div><div class="fbout">Shortcuts across the line</div>
   </div>
-  <p class="note">Calling this a model&#39;s gut feeling is my comparison, not a technical term.</p>
+  <p class="note">Calling this a model&#39;s gut feeling is my comparison, not a technical term. Feedback is one source, not the only one: what a model read before this training also shapes it, and the later training removes only part of it (<a href="https://alignment.anthropic.com/2026/pretraining-misalignment/" target="_blank" rel="noopener">Anthropic, December 2026</a>; evidence entry E16).</p>
   <h3 style="margin:40px 0 0;font-size:24px">Three things that go wrong, and what researchers call them</h3>
   <div class="card wide prob">
     <div class="probtop">
@@ -379,7 +379,7 @@ h1{max-width:none;font-size:clamp(40px,7vw,92px);white-space:nowrap}
   </div>
   <div class="card wide prob">
     <div class="probtop">
-      <div class="probtxt"><div class="step">INVENTION</div><h3 style="font-size:26px">&quot;Hallucination&quot;</h3><p class="one">The AI states something untrue, and sounds sure.</p><p>A fluent, confident answer that is false: an invented source, a wrong number, a made-up detail. Nothing in the tone tells you which sentences are solid and which are guesses.</p></div>
+      <div class="probtxt"><div class="step">INVENTION</div><h3 style="font-size:26px">&quot;Hallucination&quot;</h3><p class="one">The AI states something untrue, and sounds sure.</p><p>A fluent, confident answer that is false: an invented source, a wrong number, a made-up detail. Nothing in the tone tells you which sentences are solid and which are guesses.</p><p>Smaller, cheaper models know fewer facts. In one test, a small model that always answered was wrong 90% of the time; a small model that often said &quot;I don&#39;t know&quot; was wrong 20% of the time (<a href="https://arxiv.org/abs/2411.04368" target="_blank" rel="noopener">OpenAI, 2024</a>; evidence entry J12).</p></div>
       <div class="stat"><div class="big">9 of 10</div><div class="cap">widely used tests give no credit for &quot;I don&#39;t know&quot;.</div></div>
     </div>
     <details class="more"><summary>Why it happens, and what was measured</summary>
