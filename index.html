@@ -15,8 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0A0A0A">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230A0A0A'/%3E%3Crect x='14' y='14' width='18' height='18' fill='%23C6F432'/%3E%3Crect x='32' y='32' width='18' height='18' fill='%23C6F432'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&amp;family=IBM+Plex+Mono:wght@500;600&amp;display=swap">
+<link rel="stylesheet" href="fonts/fonts.css">
 <style>
 :root{--ink:#0A0A0A;--paper:#FFFFFF;--text:#2B2B2B;--muted:#5C5C5C;--soft:#F2F2F2;--line:#BDBDBD;--lime:#C6F432;--bandbg:#0A0A0A;--bandfg:#FFFFFF;--bandtx:#E0E0E0;color-scheme:light dark}
 @media (prefers-color-scheme:dark){:root{--ink:#F2F2F2;--paper:#0E0E0E;--text:#D2D2D2;--muted:#A0A0A0;--soft:#1B1B1B;--line:#3A3A3A;--bandbg:#1E1E1E}
@@ -363,6 +362,7 @@ body.viewing .mainsec{display:none}
 .sides2 ul{margin:0;padding-left:20px}.sides2 li{margin:0 0 12px}
 .bquote{margin:32px 0 0;font-size:26px;line-height:1.35;font-weight:700;color:var(--lime) !important;max-width:460px}
 @media (max-width:899px){.bquote{font-size:22px;margin-top:20px}}
+.foot .legal{font-size:13px;color:var(--muted)}.foot .legal a{color:inherit}
 </style>
 </head>
 <body id="top">
@@ -652,6 +652,7 @@ body.viewing .mainsec{display:none}
   <div class="foot">
     <span><b style="color:var(--ink)">Nade Kackarovska</b> &middot; <a href="https://www.linkedin.com/in/nade-kackarovska" target="_blank" rel="noopener" style="font-weight:600;text-underline-offset:3px">Connect on LinkedIn</a> &middot; <a href="mailto:emailnade@gmail.com" style="font-weight:600;text-underline-offset:3px">emailnade@gmail.com</a></span>
     <span>I am not an engineer. I use AI every day for real work, and this research started from the mistakes I kept catching, in the AI's answers and in my own questions.</span>
+    <span class="legal">&copy; 2026 Nade Kackarovska. My text is licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>: you may reuse it with credit. Quotes and linked sources belong to their authors. General information, not professional advice. <a href="privacy.html">Privacy</a>.</span>
   </div>
 </div>
 
@@ -787,22 +788,23 @@ body.viewing .mainsec{display:none}
   <div class="kicker">Fair questions</div>
   <h2>Straight answers.</h2>
   <div class="qa">
+    <details><summary>Is any of this proven?</summary>
+      <p>Partly. Flattery, invented facts and crossing the line are well measured. The loop between our biases and AI has been shown in parts, not as a whole. Whether an outside check helps is not known yet; that is what the test is for. Each claim links to its source, and the full record is on the <a href="evidence.html">evidence page</a>.</p></details>
+    <details><summary>Was this written with AI?</summary>
+      <p>Yes. I work with AI, mainly Claude, made by Anthropic, one of the companies whose models are studied here. That is a conflict of interest, so every claim links to its source, I check the key claims myself, and parts of the research were reviewed by models from two other companies: Gemini (Google) and ChatGPT (OpenAI).</p></details>
+    <details><summary>What happens to a case I share?</summary>
+      <p>It stays private, and nothing is published without asking you first. Please leave out confidential details, client names and personal data. Your email is optional, only if you want a short chat or to try the checker later. The details are in the <a href="privacy.html">privacy note</a>.</p></details>
     <details><summary>Will knowing the name of my bias help me avoid it?</summary>
       <p>Not on its own. In the studies reviewed, only teaching people that biases exist did not reduce them. Practice with feedback on people&#39;s own choices did, and the effect lasted 8 to 12 weeks (<a href="evidence.html#t-f-the-human-mind-f3-does-bias-training-last-and-carry-over">F3</a>). We are also much better at spotting weak points in someone else&#39;s argument than in our own (<a href="evidence.html#t-f-the-human-mind-f4-why-do-humans-reason">F4</a>). Whether naming the bias in your own work helps you learn is one of the things to test.</p></details>
-    <details><summary>Where can I use it?</summary>
-      <p>As described in <a href="#s-how">How it works</a>: first a plugin for Claude Code, later a connector for chat tools. The judge would be a small, separate Claude model. Whether a judge from a different company does better is one of the things to test.</p></details>
-    <details><summary>Does it see or keep my data?</summary>
-      <p>The plugin would see what your AI already sees, and nothing more. Its rules and its record would be files on your own computer. Nothing would be sent to me. The connector version would be different: it would run on my server, so what the AI sends for checking would pass through it.</p></details>
     <details><summary>Why not just a prompt, a skill or a checking agent?</summary>
       <p>A prompt or a skill is a note the AI reads, and may or may not follow. It is checked by the same AI that made the mistake. The idea here is a check that runs from outside, at fixed moments, with plain code first and a separate judge that sees only the evidence. Whether that makes a difference is not known: I found no study that compares them. So the test includes one added line of instruction, a strong skill and an ordinary checking agent, on the same tasks. If any of them does just as well, that is the answer, and I will publish it for free.</p></details>
-    <details><summary>Don&#39;t other tools already do this?</summary>
-      <p>Most check the AI&#39;s actions and output. A few small tools also look at the human&#39;s request. I found none with published results. The link between the request and what the AI then does is the focus here.</p></details>
-    <details><summary>Don&#39;t the AI companies already work on this?</summary>
-      <p>They do, and newer models already resist some of the obvious cases. Training may solve part of this without any outside check, and parts of this idea they will build themselves. What an outside check could add is independence from the model being checked, your own sources, and a look at the request itself. Whether that adds anything is what the test is for.</p></details>
+    <details><summary>Don&#39;t other tools or the AI companies already do this?</summary>
+      <p>The AI companies work on it, and newer models already resist some of the obvious cases. Training may solve part of this without any outside check. Other tools mostly check the AI&#39;s actions and output; a few small ones also look at the human&#39;s request. I found none with published results. What an outside check could add is independence from the model being checked, and a look at the request itself. Whether that adds anything is what the test is for.</p></details>
     <details><summary>Will it lecture me?</summary>
       <p>It should not. It should stay quiet unless something material is at stake, and withdraw the flag the moment you give a source. How often it gets this wrong is the first thing the prototype has to measure.</p></details>
     <details><summary>Is this for sale?</summary>
-      <p>Not today. Nothing is built yet. I want to find out whether this helps. If the test shows it does, it may become a product, as the tools from AI companies are.</p></details>
+      <p>No. It is a research project. If a test shows the checker helps, it may become a product, as the AI companies&#39; tools are.</p></details>
+
   </div>
 </div>
 
