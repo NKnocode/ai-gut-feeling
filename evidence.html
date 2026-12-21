@@ -117,12 +117,18 @@ td.nar{font-weight:700;color:var(--ink)}
 }
 .hl,.step,.cta,.cta p,.cta h2,.cta .kicker,.tag.first,.jump a.help,.jmenu .list a.help,.letter,.onlime,.onlime p,.onlime h3,.onlime a,.onlime b{color:#0A0A0A}
 .cta .btn{background:#0A0A0A;color:#FFFFFF}
+.search{margin:28px 0 8px}
+.sidesearch{margin-top:16px}
+.sidesearch label{display:block;font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:0.08em;color:var(--muted)}
+.sidesearch input{width:100%;box-sizing:border-box;margin-top:6px;padding:9px 10px;font:inherit;font-size:15px;border:2px solid var(--ink);background:var(--paper);color:var(--ink);border-radius:0}
+#qres2{margin-top:8px;font-size:13px;line-height:1.35}#qres2 ul{margin:6px 0 0;padding-left:18px;max-height:45vh;overflow-y:auto}#qres2 li{margin:4px 0}
 </style></head><body><div class="w">
 <div class="top"><div style="font-weight:800;font-size:17px">AI with a gut feeling</div><a class="back" href="index.html">&lsaquo; Back to the main page</a></div></div>
 <div id="prog" aria-hidden="true"></div>
 <aside class="side" aria-label="Sections">
 <a class="sideback" href="index.html">&lsaquo; Back to the main page</a>
 <div class="sidettl">The evidence</div>
+<div class="sidesearch"><label for="q2">Search the evidence</label><input id="q2" type="search" placeholder="A word or a name" autocomplete="off"><div id="qres2" role="status"></div></div>
 <nav>
 <a href="#t-conclusion" class="top1">Conclusion</a>
 <a href="#t-synthesis-rebuilt" class="top1">Summary</a>
@@ -130,11 +136,10 @@ td.nar{font-weight:700;color:var(--ink)}
 <div class="sidelbl">Sources</div>
 <a href="#t-a-agreement-and-people"><span class="sl">A</span><span class="sn">How AI agrees with people, and how people are affected<span class="sc">20 entries</span></span></a><a href="#t-b-working-with-ai"><span class="sl">B</span><span class="sn">People working with AI: speed, quality and skills<span class="sc">11 entries</span></span></a><a href="#t-c-checking-methods"><span class="sl">C</span><span class="sn">Methods for checking what an AI produces<span class="sc">9 entries</span></span></a><a href="#t-d-agents"><span class="sl">D</span><span class="sn">AI agents acting on their own: incidents and stress tests<span class="sc">14 entries</span></span></a><a href="#t-e-labs-and-training"><span class="sl">E</span><span class="sn">How the AI companies train and check their models<span class="sc">16 entries</span></span></a><a href="#t-f-the-human-mind"><span class="sl">F</span><span class="sn">The human mind: intuition, bias, and research that failed when repeated<span class="sc">7 entries</span></span></a><a href="#t-g-voices-and-forecasts"><span class="sl">G</span><span class="sn">Voices and forecasts: three long interviews<span class="sc">3 entries</span></span></a><a href="#t-h-counter-voices-and-lab"><span class="sl">H</span><span class="sn">Counter-voices and the heads of the AI companies<span class="sc">12 entries</span></span></a><a href="#t-i-timing-and-stale-knowl"><span class="sl">I</span><span class="sn">Timing: when an AI does not know its knowledge is old<span class="sc">6 entries</span></span></a><a href="#t-j-hallucination-and-abst"><span class="sl">J</span><span class="sn">Hallucination, and saying &quot;I don&#x27;t know&quot;<span class="sc">8 entries</span></span></a><a href="#t-k-judges-self-correction"><span class="sl">K</span><span class="sn">AI as a judge, self-correction, and trust in support tools<span class="sc">11 entries</span></span></a>
 <a href="#t-not-read-and-errors" class="top1">Not read</a>
-<a href="#q" class="top1">Search</a>
 </nav>
 </aside>
 
-<nav class="bar" aria-label="Sections"><div class="w"><a class="home" href="index.html">&lsaquo; Main page</a><span class="lbl">Jump to</span><a href="#t-conclusion">Conclusion</a><a href="#t-synthesis-rebuilt">Summary</a><a href="#t-errors">Errors found</a><a href="#t-l-biases-in-people-and-m">Biases</a><details class="srcmenu"><summary>Sources A to L &#9662;</summary><div class="srclist"><a href="#t-a-agreement-and-people"><b>A</b> How AI agrees with people, and how people are affected</a><a href="#t-b-working-with-ai"><b>B</b> People working with AI: speed, quality and skills</a><a href="#t-c-checking-methods"><b>C</b> Methods for checking what an AI produces</a><a href="#t-d-agents"><b>D</b> AI agents acting on their own: incidents and stress tests</a><a href="#t-e-labs-and-training"><b>E</b> How the AI companies train and check their models</a><a href="#t-f-the-human-mind"><b>F</b> The human mind: intuition, bias, and research that failed when repeated</a><a href="#t-g-voices-and-forecasts"><b>G</b> Voices and forecasts: three long interviews</a><a href="#t-h-counter-voices-and-lab"><b>H</b> Counter-voices and the heads of the AI companies</a><a href="#t-i-timing-and-stale-knowl"><b>I</b> Timing: when an AI does not know its knowledge is old</a><a href="#t-j-hallucination-and-abst"><b>J</b> Hallucination, and saying &quot;I don&#x27;t know&quot;</a><a href="#t-k-judges-self-correction"><b>K</b> AI as a judge, self-correction, and trust in support tools</a><a href="#t-l-biases-in-people-and-m"><b>L</b> Biases in people and in models, and how people&#x27;s feedback reaches training</a></div></details><a href="#t-not-read-and-errors">Not read</a></div></nav>
+<nav class="bar" aria-label="Sections"><div class="w"><a class="home" href="index.html">&lsaquo; Main page</a><span class="lbl">Jump to</span><a href="#q">Search</a><a href="#t-conclusion">Conclusion</a><a href="#t-synthesis-rebuilt">Summary</a><a href="#t-errors">Errors found</a><a href="#t-l-biases-in-people-and-m">Biases</a><details class="srcmenu"><summary>Sources A to L &#9662;</summary><div class="srclist"><a href="#t-a-agreement-and-people"><b>A</b> How AI agrees with people, and how people are affected</a><a href="#t-b-working-with-ai"><b>B</b> People working with AI: speed, quality and skills</a><a href="#t-c-checking-methods"><b>C</b> Methods for checking what an AI produces</a><a href="#t-d-agents"><b>D</b> AI agents acting on their own: incidents and stress tests</a><a href="#t-e-labs-and-training"><b>E</b> How the AI companies train and check their models</a><a href="#t-f-the-human-mind"><b>F</b> The human mind: intuition, bias, and research that failed when repeated</a><a href="#t-g-voices-and-forecasts"><b>G</b> Voices and forecasts: three long interviews</a><a href="#t-h-counter-voices-and-lab"><b>H</b> Counter-voices and the heads of the AI companies</a><a href="#t-i-timing-and-stale-knowl"><b>I</b> Timing: when an AI does not know its knowledge is old</a><a href="#t-j-hallucination-and-abst"><b>J</b> Hallucination, and saying &quot;I don&#x27;t know&quot;</a><a href="#t-k-judges-self-correction"><b>K</b> AI as a judge, self-correction, and trust in support tools</a><a href="#t-l-biases-in-people-and-m"><b>L</b> Biases in people and in models, and how people&#x27;s feedback reaches training</a></div></details><a href="#t-not-read-and-errors">Not read</a></div></nav>
 <div class="w">
 <h1 id="top">The <span class="hl">evidence</span>.</h1>
 <p class="lead">This is the long version behind the main page: every source that was read, what it found, how much of it was read, and what it cannot show. It is a working document, not a finished review.</p>
@@ -148,6 +153,9 @@ td.nar{font-weight:700;color:var(--ink)}
 <li><b>If you find an error,</b> please tell me: <a href="mailto:emailnade@gmail.com">emailnade@gmail.com</a>. That is what this page is for.</li>
 </ul></div>
 <p class="lead" style="font-size:18px">Start with the conclusion. The summary, the errors found and the eleven source groups follow. Each group opens on a click, and the menu jumps to any part.</p>
+<div class="search"><label for="q">Search the sources</label>
+<input id="q" type="search" placeholder="For example: sycophancy, METR, reward hacking" autocomplete="off">
+<div id="qres" role="status"></div></div>
 <section id="t-conclusion"><h2>Conclusion</h2>
 <div class="box dark" style="margin-top:20px"><p style="margin:0;font-size:24px;line-height:1.3;font-weight:800;color:var(--bandfg)">The diagnosis is well supported. The cure is untested.</p></div>
 <p>As of 9 December 2026. The letters and numbers in brackets point to the entries in the source groups below.</p>
@@ -174,9 +182,7 @@ td.nar{font-weight:700;color:var(--ink)}
 <h3>What comes next</h3>
 <p>Not more reading. A test built so that the idea can lose: the same tasks for every version, the right outcome written down first, a comparison with the plain AI, with one added line of instruction and with an existing free tool, and two counts, errors caught and correct work wrongly flagged. The result will be published whichever way it goes.</p>
 <p>This is a careful reader's conclusion, not an expert review. If you see where it is wrong, write to <a href="mailto:emailnade@gmail.com">emailnade@gmail.com</a>.</p>
-<a class="up" href="#top">Back to top</a></section><div class="search"><label for="q">Search the sources</label>
-<input id="q" type="search" placeholder="For example: sycophancy, METR, reward hacking" autocomplete="off">
-<div id="qres" role="status"></div></div>
+<a class="up" href="#top">Back to top</a></section>
 <section id="t-synthesis-rebuilt"><h2>Summary: what the research supports and what it does not</h2>
 <p><b>Added 12 December:</b> <a href="#t-l-biases-in-people-and-m">section L, biases in people and in models</a>, and whether people's feedback carries them into training.</p>
 <p>This section replaces three earlier sections: Patterns, Unused advice and What should change. Two outside reviews found that the limits written in the entries were often lost in those sections. Here every conclusion carries its limits, and research findings are kept apart from ideas for the product.</p>
@@ -7702,7 +7708,7 @@ td.nar{font-weight:700;color:var(--ink)}
     Array.prototype.forEach.call(hs,function(h){var t='',n=h.nextElementSibling;while(n&&n.tagName!=='H3'){t+=' '+n.textContent;n=n.nextElementSibling;}
       idx.push({id:h.id,title:h.textContent.trim(),text:(h.textContent+' '+t).toLowerCase()});});
   });
-  var q=document.getElementById('q'),r=document.getElementById('qres');
+  function bind(q,r){if(!q||!r){return;}
   q.addEventListener('input',function(){
     var v=q.value.trim().toLowerCase(); r.textContent='';
     if(v.length<3){return;}
@@ -7712,7 +7718,9 @@ td.nar{font-weight:700;color:var(--ink)}
     var ul=document.createElement('ul');
     hits.slice(0,40).forEach(function(e){var li=document.createElement('li'),a=document.createElement('a');a.href='#'+e.id;a.textContent=e.title;li.appendChild(a);ul.appendChild(li);});
     r.appendChild(ul);
-  });
+  });}
+  bind(document.getElementById('q'),document.getElementById('qres'));
+  bind(document.getElementById('q2'),document.getElementById('qres2'));
 })();
 </script>
 <script>
